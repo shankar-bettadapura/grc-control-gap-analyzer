@@ -1,0 +1,94 @@
+control_id,status,owner,notes
+A.5.1,Fully Implemented,CISO,Information security policy reviewed annually and published on intranet.
+A.5.2,Fully Implemented,CISO,Roles matrix documented and distributed to all departments.
+A.5.3,Partially Implemented,IT Manager,Duties segregated for finance but not for DevOps pipeline approvals.
+A.5.4,Partially Implemented,HR Director,Management policy exists but not enforced consistently across remote teams.
+A.5.5,Fully Implemented,Legal,Contacts maintained with CERT-In and RBI cyber cell.
+A.5.6,Not Implemented,CISO,No participation in ISAC or industry security forums established.
+A.5.7,Not Implemented,SOC Lead,No formal threat intelligence programme or feed subscriptions in place.
+A.5.8,Partially Implemented,PMO,Security checkpoints exist in SDLC but not in non-IT projects.
+A.5.9,Partially Implemented,IT Manager,Asset inventory exists for hardware; software and data assets not fully catalogued.
+A.5.10,Fully Implemented,HR Director,Acceptable use policy signed at onboarding; annual refresh in place.
+A.5.11,Fully Implemented,HR Director,Asset return checklist enforced at offboarding.
+A.5.12,Partially Implemented,Data Officer,Classification scheme defined for three tiers but not consistently applied.
+A.5.13,Not Implemented,Data Officer,No automated or manual labelling process implemented for documents or emails.
+A.5.14,Partially Implemented,IT Manager,Email encryption in place; no policy for removable media or print transfers.
+A.5.15,Fully Implemented,IT Manager,Role-based access control implemented across all production systems.
+A.5.16,Fully Implemented,IT Manager,Identity lifecycle managed via Azure AD with automated provisioning.
+A.5.17,Fully Implemented,IT Manager,Password policy enforced via MFA and password manager mandate.
+A.5.18,Partially Implemented,IT Manager,Access provisioning process exists; quarterly review not consistently completed.
+A.5.19,Partially Implemented,Procurement,Supplier risk questionnaire used but not applied to all third parties.
+A.5.20,Partially Implemented,Legal,Security clauses in contracts for major vendors; SMB vendors lack coverage.
+A.5.21,Not Implemented,Procurement,No ICT supply chain risk programme or BOM review process.
+A.5.22,Partially Implemented,IT Manager,Annual reviews conducted for Tier 1 suppliers only.
+A.5.23,Not Implemented,IT Manager,No formal cloud governance policy or CASB in place despite heavy AWS and SaaS usage.
+A.5.24,Fully Implemented,SOC Lead,Incident response plan documented and tested via tabletop exercise.
+A.5.25,Fully Implemented,SOC Lead,Triage and classification criteria documented in IR runbooks.
+A.5.26,Fully Implemented,SOC Lead,IR procedures tested and assigned to named responders.
+A.5.27,Partially Implemented,SOC Lead,Post-incident reviews conducted for major incidents; minor incidents not reviewed.
+A.5.28,Partially Implemented,Legal,Digital evidence procedures exist for cyber incidents; non-cyber gaps remain.
+A.5.29,Partially Implemented,CISO,BCP covers primary datacenter; remote work disruption scenarios not included.
+A.5.30,Partially Implemented,IT Manager,RTO and RPO defined for critical systems; testing incomplete for secondary systems.
+A.5.31,Fully Implemented,Legal,Legal register maintained and reviewed quarterly.
+A.5.32,Partially Implemented,Legal,IP policy in place; employee IP assignment agreements not consistently executed.
+A.5.33,Fully Implemented,Data Officer,Records retention and disposal schedules enforced.
+A.5.34,Fully Implemented,Data Officer,DPDP Act compliance programme in place with appointed DPO.
+A.5.35,Not Implemented,CISO,No independent audit or external security review conducted in past 24 months.
+A.5.36,Partially Implemented,CISO,Internal compliance reviews scheduled but backlogged by 3 months.
+A.5.37,Partially Implemented,IT Manager,SOPs exist for core operations; several newly deployed services undocumented.
+A.6.1,Fully Implemented,HR Director,Background checks mandatory for all employees and contractors.
+A.6.2,Fully Implemented,HR Director,Security responsibilities included in all employment contracts.
+A.6.3,Partially Implemented,HR Director,Annual security awareness training completed by 68% of staff; no phishing simulation.
+A.6.4,Fully Implemented,HR Director,Disciplinary procedure documented and communicated at onboarding.
+A.6.5,Fully Implemented,HR Director,Termination checklist covers all access revocation steps within 24 hours.
+A.6.6,Fully Implemented,Legal,NDA signed by all employees and contractors prior to system access.
+A.6.7,Partially Implemented,IT Manager,Remote work policy exists; endpoint compliance monitoring not enforced.
+A.6.8,Fully Implemented,SOC Lead,Incident reporting channel available via ITSM portal and email alias.
+A.7.1,Fully Implemented,Facilities,Office perimeter secured with badge access and CCTV coverage.
+A.7.2,Fully Implemented,Facilities,Server room requires two-factor physical entry.
+A.7.3,Fully Implemented,Facilities,Visitor access logged; sensitive areas restricted.
+A.7.4,Fully Implemented,Facilities,CCTV monitoring active 24/7 with 30-day retention.
+A.7.5,Partially Implemented,Facilities,UPS and fire suppression in place; flood and seismic risk not assessed.
+A.7.6,Fully Implemented,Facilities,Clean desk enforced in secure areas; visitor escort policy active.
+A.7.7,Partially Implemented,IT Manager,Screen lock policy enforced via GPO; clean desk compliance not audited.
+A.7.8,Fully Implemented,Facilities,Server racks locked and positioned away from public areas.
+A.7.9,Partially Implemented,IT Manager,Laptop encryption enforced; mobile device MDM enrollment at 74%.
+A.7.10,Partially Implemented,IT Manager,Encrypted USB policy in place; removable media inventory not maintained.
+A.7.11,Fully Implemented,Facilities,Dual power feeds and UPS with 4-hour runtime.
+A.7.12,Fully Implemented,Facilities,Structured cabling compliant with labelling and protection standards.
+A.7.13,Fully Implemented,IT Manager,Maintenance contracts active for all critical equipment; schedule documented.
+A.7.14,Fully Implemented,IT Manager,Secure wipe procedure applied to all decommissioned equipment.
+A.8.1,Partially Implemented,IT Manager,Endpoint protection deployed; BYOD devices not covered by MDM policy.
+A.8.2,Fully Implemented,IT Manager,PAM solution deployed; privileged accounts reviewed quarterly.
+A.8.3,Fully Implemented,IT Manager,Information access aligned to least privilege; enforced via RBAC.
+A.8.4,Fully Implemented,IT Manager,Source code access restricted to named developers via git permissions.
+A.8.5,Fully Implemented,IT Manager,MFA enforced for all production and cloud management access.
+A.8.6,Partially Implemented,IT Manager,Capacity monitoring in place for cloud; on-prem capacity planning informal.
+A.8.7,Fully Implemented,IT Manager,EDR deployed on all managed endpoints; definitions updated daily.
+A.8.8,Partially Implemented,IT Manager,Vulnerability scanning monthly for external assets; internal scanning quarterly.
+A.8.9,Partially Implemented,IT Manager,Hardening baseline defined for servers; workstation and network device configs not standardised.
+A.8.10,Partially Implemented,Data Officer,Data deletion procedures in place for customer data; employee data retention gaps.
+A.8.11,Not Implemented,Data Officer,No data masking implemented for non-production environments containing PII.
+A.8.12,Not Implemented,IT Manager,No DLP tooling deployed; reliance on policy controls only.
+A.8.13,Fully Implemented,IT Manager,Daily incremental and weekly full backups; restoration tested quarterly.
+A.8.14,Partially Implemented,IT Manager,Redundancy for web tier; database failover not tested in 18 months.
+A.8.15,Fully Implemented,SOC Lead,Centralised logging via SIEM with 90-day hot retention.
+A.8.16,Partially Implemented,SOC Lead,SIEM alert rules active; threat hunting not conducted regularly.
+A.8.17,Fully Implemented,IT Manager,NTP synchronisation enforced via Group Policy and cloud config.
+A.8.18,Fully Implemented,IT Manager,Privileged utility usage logged and restricted via PAM controls.
+A.8.19,Fully Implemented,IT Manager,Software installation restricted to IT-approved catalogue via endpoint policy.
+A.8.20,Fully Implemented,IT Manager,Network segmented into zones; firewall policies reviewed semi-annually.
+A.8.21,Fully Implemented,IT Manager,Network service contracts include security SLAs; reviewed annually.
+A.8.22,Fully Implemented,IT Manager,VLANs implemented for production, dev, and corporate; DMZ in place.
+A.8.23,Partially Implemented,IT Manager,DNS filtering active; no content inspection or CASB for SaaS applications.
+A.8.24,Fully Implemented,IT Manager,TLS 1.2+ enforced; encryption key management policy documented.
+A.8.25,Partially Implemented,Engineering Lead,SDLC security gates defined; SAST tooling integrated in CI pipeline but DAST absent.
+A.8.26,Partially Implemented,Engineering Lead,Security requirements in user stories for new features; legacy services not reviewed.
+A.8.27,Partially Implemented,Engineering Lead,Secure design principles applied to new architecture; not retroactively assessed.
+A.8.28,Partially Implemented,Engineering Lead,Secure coding training completed by 55% of developers; no code review checklist.
+A.8.29,Partially Implemented,Engineering Lead,Automated unit and integration tests in place; penetration testing annual only.
+A.8.30,Partially Implemented,Engineering Lead,Outsourced dev contracts include IP and confidentiality clauses; no code review of vendor output.
+A.8.31,Fully Implemented,Engineering Lead,Separate dev, staging, and production environments with no shared credentials.
+A.8.32,Fully Implemented,Engineering Lead,Change management process enforced via ITSM; emergency change process defined.
+A.8.33,Partially Implemented,Engineering Lead,Production data sanitisation process defined but applied inconsistently in test environments.
+A.8.34,Fully Implemented,CISO,Audit testing scheduled with IT; production systems protected during assessments.
